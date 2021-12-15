@@ -1,4 +1,3 @@
-Welcome to the 4180_Final_Project wiki!
 Team Members: Andre Mbakwe and Jack Pearson
 
 Georgia Institute of Technology
