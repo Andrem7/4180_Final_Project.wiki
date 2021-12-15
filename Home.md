@@ -11,7 +11,7 @@ Watch our video presentation and demo:
 
 Presentation (5min): ADDLINK
 
-Demonstration (5min): ADDLINK
+Demonstration: https://youtu.be/obv9EB1ResM
 
       PICTURE OF ME AND JACK WITH ROBOT
 
