@@ -3,9 +3,9 @@ Welcome to the 4180_Final_Project wiki!
 # Ultrasonic Sensor Bot
 
 
-Team Members: Andre Mbakwe and Jack Pearson
+**Team Members: _Andre Mbakwe and Jack Pearson_**
 
-Georgia Institute of Technology
+**Georgia Institute of Technology**
 
 Watch our video presentation and demo:
 
