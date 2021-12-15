@@ -13,7 +13,7 @@ Presentation (5min): https://docs.google.com/presentation/d/1tvGL4RcJ8XOIgn2JMuM
 
 Demonstration: https://youtu.be/obv9EB1ResM
 
-      PICTURE OF ME AND JACK WITH ROBOT
+      ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%203.05.26%20PM.png)
 
 ## Table of Content
 
