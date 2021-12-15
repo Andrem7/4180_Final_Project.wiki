@@ -24,19 +24,18 @@ PICTURE OF ME AND JACK WITH ROBOT
 > * [Schematic](https://github.com/Andrem7/4180_Final_Project/wiki#schematic) 
 > * [Connection Table](https://github.com/Andrem7/4180_Final_Project/wiki#connection-table)
 * [Source Code](https://github.com/Andrem7/4180_Final_Project/wiki#source-code)
-* [Future of Project ](https://github.com/Andrem7/4180_Final_Project/wiki#future-direction)
 
 ## Project Idea 
 
-This is a picture of an Epipremnum(a.k.a, Devil's Ivy) that we bought from Ikea to serve as the model for our project's demonstration.
+This is a picture of bluetooth application control pad user to communicate with the robot
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2011.02.02%20AM.png)
 
-Add photo of robot
+For The ECE 4180 Final Project we designed a smart robot. This self-driving uses an ultrasonic sensor to measure the distances in a room, given there are no obstacles in the way. This robot has several user interface capabilities using tools such as a LCD display, Speaker and bluetooth application. Using the bluetooth application it receives certain character patterns, which will enable the robot to select the unit mode and began scanning a room, it traverse its environment to estimate the square footage of the environment. In addition to mode section users can also control the movement of the robot using the control pads if wanted. Once the robot is done scanning the room it will then return to its initial location and report its calculations audibly through the speaker as well as through the bluetooth app. The LCD will be the face of the robot to display different facial expressions. 
 
-We love our desk plants: They make our room prettier, and they make us feel good when we look at them. However, sometimes we're simply too busy to spend time taking care of our green friends, because let's face it: If we had more time, we'd get a dog instead. Nevertheless, plants are living things so it deserves our love, or, our smart device's love.
 
-Our idea for the ECE-4180(Fall 2020)'s final project is to build a smart desk gardening solution. This is a smart machine that takes care of user’s indoor plant. It is an automated device that it controlled by two Mbed microcontrollers: one controls two motors and the other one controls other functions. It blocks direct sunlight when the ambient light level is too intense, and provide additional light when there's not enough sunlight. It has a water level sensor attached to a water container. When the water level is low, it alerts the homeowner by sounding an alarm and light up a warning light, urging them to refill. It senses the soil moisture level twice a day: When the moisture level is low, it waters the plant by controlling a pipe attached to the water container. It has an easy-to-use user interface consisted of a LCD screen and six pushbuttons, which displays the environmental values (light level, soil moisture level, and water level) and allows users to set desired light level and moisture level based on the species of their plant.
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%209.45.50%20AM.png)
 
-photo of block diagram
+  Block diagram of our device
 
 
 ## Parts List 
@@ -65,16 +64,25 @@ Non-Electronics:
 ### Device Setup
 Here's a few pictures of our fully assembled device. 
 
-ADD PHOTOS 
 
-Two mbed LPC 1768 microcontrollers are used to control all the components. Servo 1 controls the pipe that allows water to flow through and water the flower.Servo 2 is attached to a cardboard, which functions as a shade. A water level sensor is taped onto the inner wall of a water container using waterproof tape. An ambient light sensor is placed facing the window to sense the sunlight level. A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self.
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.37.35%20AM.png) 
+  Top view of Bot 
+
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.40%20AM.png)
+  Add some description 
+
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.30%20AM.png)
+  Add something 
+
+
+A mbed LPC 1768 microcontroller is used to control all the components. The 2 controls the movement of the robot. An ultrasonic is placed is placed at the front of the robot to measure the distance. A breadboard, consisting of an uLCD screen, Adafruit Bluefruit LE breakout, a speaker, SD card reader, motor driver, and class D audio amp is taped on top of the chassis.
 
 ### Schematic 
-ADD SCHEMATIC 
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%209.34.12%20AM.png)
 
 ### Connection Table
 
-ADD CONNECTION TABLE 
+https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%207.02.34%20AM.png 
 
 
 ## Source Code 
@@ -84,4 +92,4 @@ main.cpp:
 
 ADD CODE 
 
-## Future of Project
+
