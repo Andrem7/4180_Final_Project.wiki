@@ -17,8 +17,8 @@ PICTURE OF ME AND JACK WITH ROBOT
 
 ## Table of Content
 
-* Project Idea
-* Parts List
+* [Project Idea ](https://github.com/Andrem7/4180_Final_Project/wiki#project-idea)
+* [Parts List ](https://github.com/Andrem7/4180_Final_Project/wiki#parts-list)
 * Schematic and Connection Guide
 * Source Code
 * Future Direction
