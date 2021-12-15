@@ -13,7 +13,7 @@ Presentation (5min): ADDLINK
 
 Demonstration (5min): ADDLINK
 
-PICTURE OF ME AND JACK WITH ROBOT
+      PICTURE OF ME AND JACK WITH ROBOT
 
 ## Table of Content
 
@@ -69,10 +69,10 @@ Here's a few pictures of our fully assembled device.
   Top view of Bot 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.40%20AM.png)
-  Add some description 
+  LCD Displaying the area 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.30%20AM.png)
-  Add something 
+  Side view of robot 
 
 
 A mbed LPC 1768 microcontroller is used to control all the components. The 2 controls the movement of the robot. An ultrasonic is placed is placed at the front of the robot to measure the distance. A breadboard, consisting of an uLCD screen, Adafruit Bluefruit LE breakout, a speaker, SD card reader, motor driver, and class D audio amp is taped on top of the chassis.
@@ -82,8 +82,7 @@ A mbed LPC 1768 microcontroller is used to control all the components. The 2 con
 
 ### Connection Table
 
-https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%207.02.34%20AM.png 
-
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%207.02.34%20AM.png )
 
 ## Source Code 
 All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to included all the libraries.
