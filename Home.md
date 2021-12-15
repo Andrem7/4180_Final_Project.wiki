@@ -19,12 +19,12 @@ PICTURE OF ME AND JACK WITH ROBOT
 
 * [Project Idea ](https://github.com/Andrem7/4180_Final_Project/wiki#project-idea)
 * [Parts List ](https://github.com/Andrem7/4180_Final_Project/wiki#parts-list)
-* Schematic and Connection Guide
-> * Device Setup 
-> * Schematic 
-> * Table of Content
-* Source Code
-* Future Direction
+* [Schematic and Connection Guide](https://github.com/Andrem7/4180_Final_Project/wiki#schematic-and-connection-guide)
+> * [Device Setup](https://github.com/Andrem7/4180_Final_Project/wiki#device-setup) 
+> * [Schematic](https://github.com/Andrem7/4180_Final_Project/wiki#schematic) 
+> * [Connection Table](https://github.com/Andrem7/4180_Final_Project/wiki#connection-table)
+* [Source Code](https://github.com/Andrem7/4180_Final_Project/wiki#source-code)
+* [Future of Project ](https://github.com/Andrem7/4180_Final_Project/wiki#future-direction)
 
 ## Project Idea 
 
