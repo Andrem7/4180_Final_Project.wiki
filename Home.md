@@ -20,6 +20,9 @@ PICTURE OF ME AND JACK WITH ROBOT
 * [Project Idea ](https://github.com/Andrem7/4180_Final_Project/wiki#project-idea)
 * [Parts List ](https://github.com/Andrem7/4180_Final_Project/wiki#parts-list)
 * Schematic and Connection Guide
+> * Device Setup 
+> * Schematic 
+> * Table of Content
 * Source Code
 * Future Direction
 
@@ -57,3 +60,28 @@ Non-Electronics:
 * [Shadow Chassis ](https://www.sparkfun.com/products/13301)
 * [Wheel](https://www.sparkfun.com/products/13259)
 
+## Schematic and Connection Guide
+
+### Device Setup
+Here's a few pictures of our fully assembled device. 
+
+ADD PHOTOS 
+
+Two mbed LPC 1768 microcontrollers are used to control all the components. Servo 1 controls the pipe that allows water to flow through and water the flower.Servo 2 is attached to a cardboard, which functions as a shade. A water level sensor is taped onto the inner wall of a water container using waterproof tape. An ambient light sensor is placed facing the window to sense the sunlight level. A breadboard, consisting of an uLCD screen, six push buttons, and a speaker, is sticked onto the side of the self.
+
+### Schematic 
+ADD SCHEMATIC 
+
+### Connection Table
+
+ADD CONNECTION TABLE 
+
+
+## Source Code 
+All source code is included in this repository. Run it by importing the repository into the MBed Cloud Compiler. Make sure to included all the libraries.
+
+main.cpp:
+
+ADD CODE 
+
+## Future Direction
