@@ -9,7 +9,7 @@ Welcome to the 4180_Final_Project wiki!
 
 Watch our video presentation and demo:
 
-Presentation (5min): ADDLINK
+Presentation (5min): https://docs.google.com/presentation/d/1tvGL4RcJ8XOIgn2JMuMQILD6sAkKWvPi0f93dPDS5xI/edit?usp=sharing
 
 Demonstration: https://youtu.be/obv9EB1ResM
 
