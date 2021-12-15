@@ -27,15 +27,22 @@ Demonstration (5min): ADDLINK
 
 ## Project Idea 
 
-This is a picture of bluetooth application control pad user to communicate with the robot
-![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2011.02.02%20AM.png)
 
-For The ECE 4180 Final Project we designed a smart robot. This self-driving uses an ultrasonic sensor to measure the distances in a room, given there are no obstacles in the way. This robot has several user interface capabilities using tools such as a LCD display, Speaker and bluetooth application. Using the bluetooth application it receives certain character patterns, which will enable the robot to select the unit mode and began scanning a room, it traverse its environment to estimate the square footage of the environment. In addition to mode section users can also control the movement of the robot using the control pads if wanted. Once the robot is done scanning the room it will then return to its initial location and report its calculations audibly through the speaker as well as through the bluetooth app. The LCD will be the face of the robot to display different facial expressions. 
+For The ECE 4180 Final Project we designed a square distance calculating robot. The motivation for this project was to utilize only components through class kit, the robot chassis/motor, and a sensor device. This robot has several user interface tools: LCD display and Bluetooth application. The Bluetooth application is used to pick a metric calculation (mm^2,cm^2,ft^2) and also start the calculation process. In addition, the robot features a free mode which allows for movement control using the Bluetooth control pad if wanted. 
+
+Notes:
+   -there is some inherent error with the sonar sensor
+   -material texture influence
+   -sD card / Speaker functionality is not currently running due to mBed Library issues
+
+
+![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2011.02.02%20AM.png)
+  Figure 1. Bluetooth application control pad
 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%209.45.50%20AM.png)
 
-  Block diagram of our device
+  Figure 2. Block diagram of our device
 
 
 ## Parts List 
@@ -66,16 +73,16 @@ Here's a few pictures of our fully assembled device.
 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.37.35%20AM.png) 
-  Top view of Bot 
+  Image 1. Top view of Bot 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.40%20AM.png)
-  LCD Displaying the area 
+  Image 2. LCD Displaying the area 
 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%2010.38.30%20AM.png)
-  Side view of robot 
+  Image 3. Side view of robot 
 
 
-A mbed LPC 1768 microcontroller is used to control all the components. The 2 controls the movement of the robot. An ultrasonic is placed is placed at the front of the robot to measure the distance. A breadboard, consisting of an uLCD screen, Adafruit Bluefruit LE breakout, a speaker, SD card reader, motor driver, and class D audio amp is taped on top of the chassis.
+A mbed LPC 1768 microcontroller is used to control all the components. The 2 motors control the movement of the robot. An ultrasonic sensor is placed at the front of the robot to measure the distance. A breadboard, consisting of an uLCD screen, Adafruit Bluefruit LE breakout, a speaker, SD card reader, motor driver, and class D audio amp is taped on top of the chassis.
 
 ### Schematic 
 ![](https://github.com/Andrem7/4180_Final_Project/blob/main/wiki_images/Screen%20Shot%202021-12-15%20at%209.34.12%20AM.png)
