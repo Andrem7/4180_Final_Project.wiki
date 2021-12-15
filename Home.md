@@ -84,4 +84,4 @@ main.cpp:
 
 ADD CODE 
 
-## Future Direction
+## Future of Project
