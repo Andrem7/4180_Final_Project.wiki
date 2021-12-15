@@ -45,6 +45,7 @@ Electronics:
 * [Adafruit Bluefruit LE ](https://www.adafruit.com/product/2479)
 * [SparkFun Motor Driver](https://www.digikey.com/en/products/detail/sparkfun-electronics/ROB-14450/7915576?s=N4IgjCBcoLQBxVAYygMwIYBsDOBTANCAPZQDa4ArAGwIC6AvvYQExkgBKA8gEIxgAs-CgAYQDIA)
 * [Ultrasonic Distance Sensor](https://www.sparkfun.com/products/15569)
+* [SD Card Breakout](https://www.sparkfun.com/products/12941)
 * [LCD Display](https://www.sparkfun.com/products/11377)
 * [Class D Audio Amp Breakout](https://www.sparkfun.com/products/11044)
 * [ Potentiometer ](https://www.sparkfun.com/products/9806)
